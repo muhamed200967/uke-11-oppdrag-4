@@ -1,0 +1,15 @@
+.bodyI {
+    background-image: url(/bilder/a14f61f574f143f29807b8329d67119c.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.RUNN{
+font-size: 120px;
+display: flex;
+justify-content: center;
+margin-top: 30%;
+color: red;
+font-family: Creepe;
+}
