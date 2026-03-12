@@ -1,15 +1,20 @@
 .bodyI {
-    background-image: url(/bilder/a14f61f574f143f29807b8329d67119c.webp);
+background-image: url(/bilder/Spiderman-Camera.3.meme-pfarm-thumbnail.png);
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 
 .RUNN{
-font-size: 120px;
-display: flex;
-justify-content: center;
-margin-top: 30%;
-color: red;
-font-family: Creepe;
+animation-duration: a;
+
+}
+
+.carousel .slide {
+    display: none; /* Hide all slides by default */
+    padding: 2rem;
+}
+
+.carousel .slide.active {
+    display: block; /* Only show the active slide */
 }
