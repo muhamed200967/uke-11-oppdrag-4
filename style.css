@@ -5,10 +5,13 @@ background-image: url(/bilder/Spiderman-Camera.3.meme-pfarm-thumbnail.png);
 }
 
 
-.RUNN{
-animation-duration: a;
-
+.arrowpng{
+justify-content: end;
+display: flex;
+margin-top:21.7%;
 }
+
+
 
 .carousel .slide {
     display: none; /* Hide all slides by default */
@@ -17,4 +20,18 @@ animation-duration: a;
 
 .carousel .slide.active {
     display: block; /* Only show the active slide */
+}
+
+.slaveromm{
+background-image: url(/bilder/scarryroom.2.jpg);
+background-repeat: no-repeat;
+background-size:cover;
+}
+
+
+.door{
+    background-image: url(/bilder/pngtree-haunted-wooden-door-creepy-abandoned-house-background-image_17128470.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
 }
